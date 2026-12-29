@@ -1,0 +1,23 @@
+{
+  "name": "India · Cane satellite feasibility",
+  "hosts": [
+    "earth-search.aws.element84.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "in_india_cane_satellite_feasibility",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "IN_INDIA_CANE_SATELLITE_COVERAGE_QA.csv",
+          "IN_INDIA_CANE_SATELLITE_SCENE_INVENTORY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
